@@ -302,7 +302,7 @@ Shared<const Frame> Frame::CIRF()
 
     static const Shared<const Provider> providerSPtr = std::make_shared<const CIRFProvider>();
 
-    return Frame::Emplace("CIRF", false, Frame::GCRF(), providerSPtr);
+    return Frame::Emplace("CIRF", true, Frame::GCRF(), providerSPtr);
 }
 
 Shared<const Frame> Frame::TIRF()
