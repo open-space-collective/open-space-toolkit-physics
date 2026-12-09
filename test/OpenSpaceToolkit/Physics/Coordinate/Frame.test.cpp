@@ -262,7 +262,7 @@ TEST_F(OpenSpaceToolkit_Physics_Coordinate_Frame, IsQuasiInertial)
         EXPECT_TRUE(Frame::TOD(Instant::J2000(), iau::Theory::IAU_2006)->isQuasiInertial());
         EXPECT_TRUE(Frame::TEME()->isQuasiInertial());
         EXPECT_TRUE(Frame::TEMEOfEpoch(Instant::J2000())->isQuasiInertial());
-        EXPECT_FALSE(Frame::CIRF()->isQuasiInertial());
+        EXPECT_TRUE(Frame::CIRF()->isQuasiInertial());
         EXPECT_FALSE(Frame::TIRF()->isQuasiInertial());
         EXPECT_FALSE(Frame::ITRF()->isQuasiInertial());
     }
